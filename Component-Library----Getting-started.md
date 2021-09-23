@@ -47,12 +47,12 @@ Last but not least is the configuration file. We use JSON to specify
 {
     "slug": "image",
     "default": {
-        
+        "componentName": false    
     },
     "description": {
-       
+       "componentName": "The name of this component"
     },
-    "view": "image.blade.php",
+    "view": "myComponent.blade.php",
     "dependency": {
         "sass": {
             "components": [
