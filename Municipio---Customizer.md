@@ -61,6 +61,23 @@ In this section we assume that you either have creating a new panel or utilizing
 ## Create & access a view variable
 
 ## Create a filter
+A modifier filter can apply classes to all components rendered, they are applied automatically and limited by context arrays. 
+
+### What is a context? 
+The context is an array of strings provided whenever a component is used. They are optional and may only exist where needed. We do however encourage the use of context array, to let developers adjust with modifier filters at a granular level. 
+
+We use a dot-based standard for designing context strings. There are not any specification about each level, but we encourage to atleast start with the type of product as a namespace.* Municipio is always in the namespace site. and modularity in the namespace module.*
+
+````
+@logotype([
+    'src'=> $logotype->url,
+    'alt' => $lang->goToHomepage,
+    'classList' => ['c-nav__logo'],
+    'context' => ['site.header.logo', 'site.header.casual.logo']
+])
+@endlogotype
+```` 
+_Example of contexts for the site logoype._
 
 
 # Design share & Design Libray
