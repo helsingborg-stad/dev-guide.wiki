@@ -17,7 +17,8 @@ There are three major concepts in the customizer, they are the following:
 ## Adding a panel
 The panels are defined by code in the customizerPanels class found in [/library/Customizer/CustomizerPanels.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Customizer/CustomizerPanels.php). This is a multidimensional array that reflects the top and secondary levels. 
 
-`private $configuration = [
+````
+private $configuration = [
     'component' => [
       [
         'id' => 'card', 
@@ -25,7 +26,8 @@ The panels are defined by code in the customizerPanels class found in [/library/
         'active' => true
       ]
     ]
-]`
+]
+````
 
 The configuration parameters consists of the following: 
 * **id:** A unique id of the panel, this also decides the configuration file to fetch by compiling a name by the standard "customizer-{$id}.json. We will look for this file and utilizate it to prefix, suffix and set default values according to your configuration. 
