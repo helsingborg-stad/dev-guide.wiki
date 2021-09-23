@@ -1,5 +1,3 @@
-# Customization
-
 Municipio is built to be flexible in as many ways as possible. Therefore it provides a set of useful customization tools. 
 
 
@@ -15,6 +13,27 @@ There are three major concepts in the customizer, they are the following:
 
 ### Customizer layout
 ![Customizer overview](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/documentation/assets/customizer.png "Overview of the customizer structure.")
+
+## Adding a panel
+The panels are defined by code in the customizerPanels class found in [/library/Customizer/CustomizerPanels.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Customizer/CustomizerPanels.php). This is a multidimensional array that reflects the top and secondary levels. 
+
+`private $configuration = [
+    'component' => [
+      [
+        'id' => 'card', 
+        'title' => "Card", 
+        'active' => true
+      ]
+    ]
+]`
+
+The configuration parameters consists of the following: 
+* **id:** A unique id of the panel, this also decides the configuration file to fetch by compiling a name by the standard "customizer-{$id}.json. We will look for this file and utilizate it to prefix, suffix and set default values according to your configuration. 
+* **title:** A (for now) untranslatable title to name the panel in the customizer. 
+* **active:** If the panel should be visible or not fot the administrator of the site. 
+
+
+
 
 ### Adding a css variable
 
