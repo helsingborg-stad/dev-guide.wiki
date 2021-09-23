@@ -42,11 +42,22 @@ The configuration parameters consists of the following:
 5. Add to acfExportManager configuration in [/library/Bootstrap.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Bootstrap.php). The key should reflect the customizer-{$id} format described in "adding a panel section". Add the group id as value for the key. 
 6. Save the group again to get it stored. 
 
-### Creating a customizer option
+## Importing a acf configuration
+
+
+## Creating a customizer option
 In this section we assume that you either have creating a new panel or utilizing a previously existing panel. 
 
 1. If you want the field in a new panel, create it according to the "adding a panel" section. 
 2. Go to the sections "custom fields".
     * If you have choosen to create a new panel, click add new. Follow up with the "stoing a configuration" documentation. 
-    * If you want to add your field to an existing panel, follow the instructions in "importing a acf file". 
+    * If you want to add your field to an existing panel, follow the instructions in "importing a acf configuration". 
 3. Create your field in decided configuration. 
+
+## Create a css variable
+
+### Colors with transparency
+
+## Create & access a view variable
+
+## Create a filter
