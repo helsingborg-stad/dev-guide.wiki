@@ -45,7 +45,7 @@ Last but not least is the configuration file. We use JSON to specify
 ```json
 
 {
-    "slug": "image",
+    "slug": "myComponent",
     "default": {
         "componentName": false    
     },
