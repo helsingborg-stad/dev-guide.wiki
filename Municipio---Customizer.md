@@ -37,9 +37,10 @@ The configuration parameters consists of the following:
 1. Go to the sections "custom fields".
 2. Click add new.
 4. Give the setting a suitable name. 
-3. Map to the customizer panel.
-4. Save the panel, the group id will not be persistent before first save of the configuration. 
-5. Add to acfExportManager configuration in [/library/Bootstrap.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Bootstrap.php). The key should reflect the customizer-{$id} format described in "adding a panel section". 
+3. Map to the customizer panel using the predefined [location rules](https://www.advancedcustomfields.com/resources/custom-location-rules/) (Customizer == Panel name).
+4. Save the panel, the group id will not be persistent before first save of the configuration (group ids can be found just above the publish/update button and looks similar to this: group_6144852296570). 
+5. Add to acfExportManager configuration in [/library/Bootstrap.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Bootstrap.php). The key should reflect the customizer-{$id} format described in "adding a panel section". Add the group id as value for the key. 
+6. Save the group again to get it stored. 
 
 ### Creating a customizer option
 In this section we assume that you either have creating a new panel or utilizing a previously existing panel. 
