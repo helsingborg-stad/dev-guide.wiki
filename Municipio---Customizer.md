@@ -37,5 +37,8 @@ The configuration parameters consists of the following:
 
 ### Adding a css variable
 
-1. Go to the customizer
-2. 
+1. If you want the field in a new panel, create it according to the "adding a panel" section. 
+2. Go to the sections "custom fields".
+    * If you have choosen to create a new panel, click add new. Follow up with the "stoing a configuration" documentation. 
+    * If you want to add your field to an existing panel, follow the instructions in "importing a acf file". 
+3. Create your field in decided configuration. 
