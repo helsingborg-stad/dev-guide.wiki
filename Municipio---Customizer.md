@@ -12,7 +12,7 @@ There are three major concepts in the customizer, they are the following:
 - Css Variable
 
 ### Customizer layout
-![Customizer overview](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/documentation/assets/customizer.png "Overview of the customizer structure.")
+![Customizer overview](https://lucid.app/publicSegments/view/6a24b049-8038-426b-8a1e-ac2f8d1779f5/image.jpeg "Overview of the customizer structure.")
 
 ## Adding a panel
 The panels are defined by code in the customizerPanels class found in [/library/Customizer/CustomizerPanels.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Customizer/CustomizerPanels.php). This is a multidimensional array that reflects the top and secondary levels. 
