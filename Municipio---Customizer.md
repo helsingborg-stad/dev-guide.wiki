@@ -81,6 +81,8 @@ We use a dot-based standard for designing context strings. There are not any spe
 ```` 
 _Example of contexts for the site logoype._
 
+### How do i know what contexts a targeted component are using? 
+At the moment the only way to know this, is by browsing trough the code to the view. A backlog item to improve this functionality (visual indicators of contexts in preview). 
 
 # Design share & Design Libray
 The design share tab allows you and others to share your design with the community. It was developed because of the phrase "I wan't a site that looks like that!". Now you can, by just selecting the sitename in the dropdown and choosing pushlish. All settings made of the apperance in the customizer, will automatically be transfered to your installation. 
