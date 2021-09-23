@@ -32,10 +32,31 @@ This would be an Atom because it will probably be used by Molecules and they in 
 
 included in Organizms. So the path would be views/pages/components/Atoms/Text.blade.php.
 
-1. Create a new documentation view `mkdir views/pages/components/{Atomic denotation}/{ComponentName}.blade.php`
-2. Create a new component usage directory 
+1. Create a new documentation view `touch views/pages/components/{Atomic denotation}/{ComponentName}.blade.php`
 
- 
+```php
+@extends('layout.containers.doc')
+
+@section('doc-content')
+    @markdown
+        #A title      
+    @endmarkdown
+
+
+    @doc(['slug' => '{ComponentNamess}'])
+    @enddoc
+@stop
+```
+
+2. Create a new component usage directory `mkdir views/pages/usage/{ComponentName}` 
+3. Create a usage example view `touch views/pages/usage/{ComponentName}/{ExampleName}.blade.php` 
+
+```php
+@text(['key' => 'value'])
+@endtext
+```
+
+4. Create a configuration file for the usage examples 
 
 ## Utility classes
 
