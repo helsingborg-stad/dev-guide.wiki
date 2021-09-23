@@ -20,9 +20,12 @@ class MyComponent extends \ComponentLibrary\Component\BaseController
 }
 ```
 
-## VIEW
+## VIEWS
 
 Each component has at least one view file which is used to render the data from the controller.
+
+These view files are registered within our Blade Engine Wrapper, a headless version of Laravels blade engine.
+[Blade Engine Wrapper](https://github.com/helsingborg-stad/dev-guide/wiki/Blade-engine-wrapper)
 
 More information about Blade templates can be found here https://laravel.com/docs/8.x/blade
 
