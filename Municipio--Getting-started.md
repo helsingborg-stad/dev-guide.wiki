@@ -26,6 +26,15 @@ Each component has at least one view file which is used to render the data from 
 
 More information about Blade templates can be found here https://laravel.com/docs/8.x/blade
 
+A simple view could look like this 
+
+```html
+<div id="{{ $id }}" class="{{ $class }}" {!! $attribute !!}>
+    @if(isset($componentName))
+        Hello from {{$componentName}}!
+    @endif
+</div>
+```
 
 
 
@@ -33,3 +42,23 @@ More information about Blade templates can be found here https://laravel.com/doc
 
 Last but not least is the configuration file. We use JSON to specify 
 
+```json
+
+{
+    "slug": "image",
+    "default": {
+        
+    },
+    "description": {
+       
+    },
+    "view": "image.blade.php",
+    "dependency": {
+        "sass": {
+            "components": [
+               
+            ]
+        }
+    }
+}
+```
