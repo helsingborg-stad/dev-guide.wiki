@@ -85,4 +85,4 @@ _Example of contexts for the site logoype._
 # Design share & Design Libray
 The design share tab allows you and others to share your design with the community. It was developed because of the phrase "I wan't a site that looks like that!". Now you can, by just selecting the sitename in the dropdown and choosing pushlish. All settings made of the apperance in the customizer, will automatically be transfered to your installation. 
 
-All sites will be automatically published in the design library directory, and there are at this moment no way to opt-out of this feature. The design library will not however publish sites that's not accessible on the internet (DNS lookup feature). 
+All sites will be automatically published in the design library directory, and there are at this moment no way to opt-out of this feature. The design library will however exclude sites that's not accessible on the internet (DNS lookup feature). 
