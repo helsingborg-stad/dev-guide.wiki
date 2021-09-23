@@ -81,7 +81,7 @@ We use a dot-based standard for designing context strings. There are not any spe
 ```` 
 _Example of contexts for the site logoype._
 
-### How do i know what contexts a targeted component are using? 
+### How do i know what contexts a target component are using? 
 At the moment the only way to know this, is by browsing trough the code to the view. A backlog item to improve this functionality (visual indicators of contexts in preview). 
 
 # Design share & Design Libray
