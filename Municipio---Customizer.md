@@ -32,10 +32,17 @@ The configuration parameters consists of the following:
 * **title:** A (for now) untranslatable title to name the panel in the customizer. 
 * **active:** If the panel should be visible or not fot the administrator of the site. 
 
+## Creating a new ACF configuration
 
+1. Go to the sections "custom fields".
+2. Click add new.
+4. Give the setting a suitable name. 
+3. Map to the customizer panel.
+4. Save the panel, the group id will not be persistent before first save of the configuration. 
+5. Add to acfExportManager configuration in [/library/Bootstrap.php](https://github.com/helsingborg-stad/Municipio/blob/3.0/develop/library/Bootstrap.php). The key should reflect the customizer-{$id} format described in "adding a panel section". 
 
-
-### Adding a css variable
+### Creating a customizer option
+In this section we assume that you either have creating a new panel or utilizing a previously existing panel. 
 
 1. If you want the field in a new panel, create it according to the "adding a panel" section. 
 2. Go to the sections "custom fields".
