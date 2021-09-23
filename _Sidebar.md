@@ -9,4 +9,5 @@ Table of contents
         * [Filter reference](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
         * [Action reference](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
     * [Component Library](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
+        * [Getting started](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio--Getting-started)
     * [Styleguide](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
