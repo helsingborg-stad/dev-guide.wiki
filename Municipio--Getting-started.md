@@ -1,0 +1,35 @@
+# Components
+
+A component consists of three files. A controller **[MyComponent.php]** , a view file[myComponent.blade.php] and a config file[myComponent.json].
+
+## Controller
+
+The controller class extends our BaseController which gives us access to a number of things. For example the classList, attributeList and baseClass.
+
+A boilerplate for a controller with the bare minimum could look like this:
+
+```php
+class MyComponent extends \ComponentLibrary\Component\BaseController
+{
+    public function init() {
+      
+        //Extract array for easy access (fetch only)
+        extract($this->data);
+       
+    }
+}
+```
+
+## VIEW
+
+Each component has at least one view file which is used to render the data from the controller.
+
+More information about Blade templates can be found here https://laravel.com/docs/8.x/blade
+
+
+
+
+## Configuration
+
+Last but not least is the configuration file. We use JSON to specify 
+
