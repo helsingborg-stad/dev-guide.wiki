@@ -9,6 +9,6 @@ Table of contents
         * [Filter reference](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio--Filter-reference)
         * [Action reference](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
     * [Component Library](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
-        * [Getting started](https://github.com/helsingborg-stad/dev-guide/wiki/Component-library--Getting-started)
+        * [Getting started](https://github.com/helsingborg-stad/dev-guide/wiki/Component-Library----Getting-started)
     * [Styleguide](https://github.com/helsingborg-stad/dev-guide/wiki/Municipio)
         * [Getting started](https://github.com/helsingborg-stad/dev-guide/wiki/Styleguide--Getting-started)
