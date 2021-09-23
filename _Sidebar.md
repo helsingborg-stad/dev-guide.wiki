@@ -1,1 +1,1 @@
-test sidebar
+Table of contents
