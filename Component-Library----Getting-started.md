@@ -40,7 +40,9 @@ A simple view could look like this
 
 ## Configuration
 
-Last but not least is the configuration file. We use JSON to specify 
+Last but not least is the configuration file. We use JSON to specify default values for 
+the component properties and the descriptions are used to generate the documentation for our Styleguide
+https://github.com/helsingborg-stad/styleguide.
 
 ```json
 
