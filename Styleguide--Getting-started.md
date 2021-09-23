@@ -56,9 +56,18 @@ included in Organizms. So the path would be views/pages/components/Atoms/Text.bl
 @endtext
 ```
 
-4. Create a configuration file for the usage examples 
+4. Create a configuration file for the usage examples `touch views/pages/usage/{ComponentName}/{ExampleName}.json` 
+```php
+{
+    "ExampleName":{
+        "heading": "A heading",
+        "subHeading": "",
+        "text": "An explanation of the example."
+    }
+}
+```
 
 ## Utility classes
 
-## Icons
+Utility classes are 
 
